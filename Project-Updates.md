@@ -9,6 +9,11 @@ No functionality was added.
 Add an ability to choose a hero with basic DB data. 
 Add functionality to save scene preferences in "PlayerPrefs"
 
+### Scene/Unity_Main_Scene_ClickSound  --- Not delivered to Remote yet
+Add background to the character card.
+Small fix with character position. Was displayed with bad coordinates
+Add sound effects when buttons are pressed. 
+
 # Basic Scene (Main game scene)
 ### Scene/UnityBasicScene_1.1
 
