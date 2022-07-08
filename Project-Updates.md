@@ -12,7 +12,8 @@ Add functionality to save scene preferences in "PlayerPrefs"
 ### Scene/Unity_Main_Scene_ClickSound  --- Not delivered to Remote yet
 Add background to the character card.
 Small fix with character position. Was displayed with bad coordinates
-Add sound effects when buttons are pressed. 
+Add sound effects when buttons are pressed.
+Add new text font.
 
 # Basic Scene (Main game scene)
 ### Scene/UnityBasicScene_1.1
