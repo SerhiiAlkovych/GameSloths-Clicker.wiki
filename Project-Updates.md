@@ -9,7 +9,7 @@ No functionality was added.
 Add an ability to choose a hero with basic DB data. 
 Add functionality to save scene preferences in "PlayerPrefs"
 
-### Scene/Unity_Main_Scene_ClickSound  --- Not delivered to Remote yet
+### Scene/MainMenu/MainMenuLoadNextScene 
 Add background to the character card.
 Small fix with character position. Was displayed with bad coordinates
 Add sound effects when buttons are pressed.
@@ -25,4 +25,12 @@ Add background and pads change logic
 
 ### Scene/UnityBasicScene_1.3
 Add background and pads change logic. Add an Index to allow change of a scene and pad's background image randomly.
-Preparation to integrate an option, change the background every 10 enemies death (Will be deployed in the future steps). 
+Preparation to integrate an option, change the background every 10 enemies death (Will be deployed in the future steps).
+
+### Scene/MainScene/MainSceneLoadGameFromDB
+Add player spawn function - only player 0 has correct rigidbody and colider, scripts assigned. Need to do!!!
+Add enemy spawn function with enemy 0 only for now. Same situation. Need to add all components to other prefabs
+Add a small fix in player spawn coordinates.
+Enemy animation is playing but get hit function is not working. Should be fixed soon.
+
+
