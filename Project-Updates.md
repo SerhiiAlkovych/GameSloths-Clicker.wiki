@@ -33,4 +33,10 @@ Add enemy spawn function with enemy 0 only for now. Same situation. Need to add 
 Add a small fix in player spawn coordinates.
 Enemy animation is playing but get hit function is not working. Should be fixed soon.
 
+###  Scene/MainScene/TestWithFix
+Add a fix with enemy spawn(Removed duplicate spawn)
+Add a fix to the player's collider and animation.
+Add a fix to enemies, attached a health helper, and add an option to display HP.
+Add a fix to gold text. Now it's displayed and gold prefab animation is running
+
 
